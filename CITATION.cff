@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Reliability-Aware Model Selection for UAV Semantic Segmentation: code and results"
+authors:
+  - family-names: Gul
+    given-names: Nadeem
+version: 1.0.0
+date-released: 2026-12-06
+license: MIT
+keywords:
+  - UAV semantic segmentation
+  - model selection
+  - ranking uncertainty
+  - selection regret
+  - reproducibility
